@@ -38,10 +38,7 @@
       <stop offset=".7" stop-color="#7C3AED"/>
       <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
     </linearGradient>
-    <!-- True Arch Clip Path -->
-    <clipPath id="h-arch">
-      <path d="M850 390 V202 A116 116 0 0 1 1082 202 V390 Z"/>
-    </clipPath>
+    <!-- True Arch Clip Path removed -->
   </defs>
   <style>
     .h-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -79,46 +76,6 @@
     <line x1="0" y1="400" x2="1200" y2="400" stroke="#EDE9FE" stroke-dasharray="2 6"/>
   </g>
   <g>
-    <!-- Right Arch Orbit Graphic -->
-    <g class="h-rise d2">
-      <!-- Orbit Rings -->
-      <circle class="h-spin-cw" cx="966" cy="208" r="170" fill="none" stroke="#7C3AED" stroke-opacity=".25" stroke-dasharray="4 8"/>
-      <circle class="h-spin-ccw" cx="966" cy="208" r="215" fill="none" stroke="#A78BFA" stroke-opacity=".18" stroke-dasharray="2 10"/>
-      <!-- Arch Backing Halo -->
-      <path d="M844 394 V204 A122 122 0 0 1 1088 204 V394 Z" fill="#24143D" fill-opacity=".7"/>
-      <!-- Arch frame -->
-      <path d="M838 394 V208 A127 127 0 0 1 1092 208 V394 Z" fill="none" stroke="#A78BFA" stroke-opacity=".3">
-        <animate attributeName="stroke-opacity" values=".15;.5;.15" dur="5s" repeatCount="indefinite"/>
-      </path>
-      <!-- Real Portrait Photo -->
-      <g clip-path="url(#h-arch)">
-        <rect x="850" y="86" width="232" height="308" fill="#140D24"/>
-        <linearGradient id="h-photo-fade" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#7C3AED" stop-opacity=".15"/>
-          <stop offset=".6" stop-color="#140D24" stop-opacity="0"/>
-          <stop offset="1" stop-color="#0B0714" stop-opacity=".85"/>
-        </linearGradient>
-        <rect x="850" y="86" width="232" height="308" fill="url(#h-photo-fade)"/>
-      </g>
-      <!-- Frame border -->
-      <path class="h-draw" d="M850 390 V208 A116 116 0 0 1 1082 208 V390 Z" fill="none" stroke="#DDD6FE" stroke-width="1.5" stroke-opacity=".6"/>
-      <!-- Data tags beside portrait -->
-      <g class="h-rise d4">
-        <rect x="714" y="190" width="124" height="28" rx="14" fill="#1C1236" stroke="#8B5CF6" stroke-opacity=".4"/>
-        <circle cx="730" cy="204" r="4" fill="#38BDF8"/>
-        <text font-family="ui-monospace,monospace" x="742" y="208" font-size="10.5" fill="#DDD6FE">Data &amp; Analytics</text>
-      </g>
-      <g class="h-rise d5">
-        <rect x="1092" y="240" width="86" height="28" rx="14" fill="#1C1236" stroke="#8B5CF6" stroke-opacity=".4"/>
-        <circle cx="1108" cy="254" r="4" fill="#10B981"/>
-        <text font-family="ui-monospace,monospace" x="1118" y="258" font-size="10.5" fill="#DDD6FE">AI &amp; ML</text>
-      </g>
-      <g class="h-rise d5">
-        <rect x="730" y="300" width="108" height="28" rx="14" fill="#1C1236" stroke="#8B5CF6" stroke-opacity=".4"/>
-        <circle cx="746" cy="314" r="4" fill="#A78BFA"/>
-        <text font-family="ui-monospace,monospace" x="756" y="318" font-size="10.5" fill="#DDD6FE">Pune, India</text>
-      </g>
-    </g>
     <!-- Left Typography -->
     <g class="h-rise d1">
       <g transform="translate(60 74)">
