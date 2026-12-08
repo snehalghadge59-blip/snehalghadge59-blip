@@ -1,5 +1,5 @@
 <a href="https://snehalsportfolio2027.netlify.app">
-  <img src="assets/snehal-hero-portrait.svg?v=2" width="100%" alt="Snehal Ghadge — Data &amp; AI Developer. Transforming data into insights and building scalable machine learning systems.">
+  <img src="assets/snehal-hero-portrait.svg?v=3" width="100%" alt="Snehal Ghadge — Data &amp; AI Developer. Transforming data into insights and building scalable machine learning systems.">
 </a>
 
 
